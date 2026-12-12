@@ -1,4 +1,4 @@
-# Instant Noodles' One-Line Yelp Review
+# instant-noodles-yelp-review-20261212
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27
 
